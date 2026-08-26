@@ -1,14 +1,36 @@
-# E-commerce Recommendation Engine 🚀
+# 🛒 E-commerce Recommendation Engine 🚀
 
-Este es el proyecto base para el **Team Yellow**. Una plataforma de E-commerce moderna con un Sistema de Recomendación Inteligente, construida bajo estándares profesionales de arquitectura.
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18-316192?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-Enabled-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
 
+Plataforma integral de **Comercio Electrónico con Sistema de Recomendación Inteligente**, desarrollada por el **Team Yellow** bajo estándares rigurosos de arquitectura de software, desacoplamiento de capas y portabilidad mediante contenedores.
+
+---
+
+## 🏛️ Documentación de Ingeniería & Arquitectura
+
+Toda la base arquitectónica y el modelado de datos se encuentran completamente documentados en la carpeta [`/docs`](./docs):
+
+- 📊 **[Diagrama Entidad-Relación (ER)](./docs/Diagrama%20ER.png):** Modelado relacional completo de productos, usuarios, transacciones y eventos de recomendación.
+- 🏗️ **[Arquitectura del Sistema](./docs/architecture.md):** Estructura modular, capas lógicas y flujo de datos.
+- 🧠 **[Motor de Recomendación](./docs/recommendation-system.md):** Lógica analítica y criterios algorítmicos para la personalización de sugerencias.
+- 📦 **[Descripción de Módulos](./docs/modules-description.md):** Catálogo de componentes y responsabilidades funcionales.
+- 📑 **[Manual de Base de Datos](./docs/Manual_BD_EIE.docx):** Diccionario técnico de tablas, tipos de datos e índices.
+
+<p align="center">
+  <img src="./docs/Diagrama%20ER.png" alt="Diagrama Entidad-Relación" width="750px" />
+</p>
+
+---
 ## 🏛️ El Alma del Proyecto: `prisma.schema`
 En este proyecto, la **Verdad Absoluta** reside en el archivo [schema.prisma](/backend/prisma/schema.prisma). 
 - **Es el contrato:** Define qué tablas existen y qué datos maneja el equipo.
 - **Es universal:** No importa si usas Postgres Manual, Docker o Supabase; todos usamos el mismo "plano" para que el código sea compatible.
 - **Regla de Oro:** Nunca edites tablas a mano en DBeaver. Edita el esquema y corre `npm run prisma:migrate`.
-
----
 
 ---
 
